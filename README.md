@@ -84,6 +84,8 @@ Predictive Indicators: Tenure, activity status, and product usage are strong chu
 Data-Driven Decisions: EDA helps companies improve marketing and retention strategies.
 Synthetic Data Advantage: Allows safe experimentation without compromising real customer data.
 The structured EDA approach improves clarity, analytical depth, and business decision-making capability.
-Author
+
+
+   Author
 p.karthihai selvan
 Student at Kamaraj College Thoothukudi, Tamil Nadu
